@@ -1,0 +1,8 @@
+.venv/
+data/
+artifacts/
+tests/
+scripts/
+requirements-dev.txt
+.pytest_cache/
+__pycache__/
