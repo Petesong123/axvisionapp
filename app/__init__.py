@@ -1,0 +1,1 @@
+"""KolektorSDD educational inspection application."""

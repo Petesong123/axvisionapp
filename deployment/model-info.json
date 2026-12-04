@@ -1,0 +1,9 @@
+{
+  "model_version": "kolektorsdd-hog-logreg-v1",
+  "preprocessing_version": "gray-letterbox-hog-v1",
+  "run_id": "ecb2075db4db538a",
+  "threshold": 0.011665252977613545,
+  "preprocessing_sha256": "6d134b7a77214b65ad640b58b249d49ff27f0e674131268090fe674cc2033d6c",
+  "score_note": "Not accuracy or a calibrated real-world defect probability.",
+  "positive_class": 1
+}
